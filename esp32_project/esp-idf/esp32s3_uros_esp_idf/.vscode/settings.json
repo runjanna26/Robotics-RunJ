@@ -1,0 +1,49 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPath": "/home/runj/esp/esp-idf",
+  "idf.pythonInstallPath": "/usr/bin/python3",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.port": "/dev/ttyACM0",
+  "idf.toolsPath": "/home/runj/.espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "idf.flashType": "UART",
+  "files.associations": {
+    "nvs_flash.h": "c",
+    "esp_wifi.h": "c",
+    "task.h": "c",
+    "qos_profiles.h": "c",
+    "freertos.h": "c",
+    "micro_ros_setup.h": "c",
+    "ostream": "c",
+    "config.h": "c",
+    "uros_network_interfaces.h": "c",
+    "watchdog_timer.h": "c",
+    "stdio.h": "c",
+    "uart_periph.h": "c",
+    "gpio.h": "c",
+    "uart_types.h": "c",
+    "uart_hal.h": "c",
+    "esp_log.h": "c",
+    "dynamixel_sdk.h": "c",
+    "port_handler.h": "c",
+    "esp_system.h": "c",
+    "twai.h": "c",
+    "array": "c",
+    "string": "c",
+    "string_view": "c",
+    "span": "c",
+    "akmotors.h": "c",
+    "vector": "c",
+    "battery_state.h": "c",
+    "int16_multi_array.h": "c",
+    "int8_multi_array.h": "c",
+    "u_int16_multi_array.h": "c",
+    "oaic.h": "c",
+    "esp_timer.h": "c",
+    "random": "c"
+  }
+}
